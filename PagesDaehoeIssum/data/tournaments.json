@@ -69645,48 +69645,6 @@
     "inferredEligibilityText": "남복 골드"
   },
   {
-    "id": "facility_notice-isdc-423",
-    "sourceType": "FACILITY_NOTICE",
-    "sourceName": "성남 시설공지",
-    "sourceUrl": "https://res.isdc.co.kr/noticeDetail.do?idx=423",
-    "sourceId": "isdc-423",
-    "sourceEventId": "isdc-423",
-    "titleRaw": "시립테니스장 사용허가(제16회 성남배전국동호인 테니스대회)",
-    "titleNormalized": "시립장사용허가",
-    "eventTags": [
-      "제16회 성남배전국동호인 테니스대회"
-    ],
-    "regionSido": "경기도",
-    "regionSigungu": "성남시",
-    "tournamentScope": "시설",
-    "tournamentType": "생활체육",
-    "organizer": "성남도시개발공사",
-    "startDate": "2026-08-12",
-    "endDate": "2026-08-12",
-    "status": "대회종료",
-    "registrationStatusRaw": "대회종료",
-    "registrationStatusCode": "UNKNOWN",
-    "registrationCountCurrent": null,
-    "registrationCapacity": null,
-    "registrationUnit": "unknown",
-    "venueName": "국민체육센터",
-    "feeAmount": null,
-    "feeUnit": "unknown",
-    "detailUrl": "https://res.isdc.co.kr/noticeDetail.do?idx=423",
-    "applicationMethodText": "시설 공지 원문 확인",
-    "attachments": [],
-    "media": [],
-    "divisions": [],
-    "crawledAt": "2026-08-13T22:12:29.093Z",
-    "updatedAt": "2026-08-13T22:12:29.093Z",
-    "contentHash": "33718d184b6dce8cc126bd69ab1a1d9a0e198eb44256dec56326ae33d7a94b67",
-    "duplicateKey": "시립장사용허가|2026-08-12|성남시|국민체육센터",
-    "confidenceScore": 75,
-    "alternateSources": [],
-    "firstSeenAt": "2026-08-13T22:12:40.191Z",
-    "syncStatus": "seen"
-  },
-  {
     "id": "tennistown-tennistown-f7b9beb77124",
     "media": [
       {
