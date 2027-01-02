@@ -72449,8 +72449,8 @@
     "duplicateKey": "서귀포칠십리|2027-01-20|서귀포시|서귀포",
     "confidenceScore": 100,
     "alternateSources": [],
-    "syncStatus": "new",
-    "firstSeenAt": "2027-01-01T01:57:28.451Z"
+    "firstSeenAt": "2027-01-01T01:57:28.451Z",
+    "syncStatus": "seen"
   },
   {
     "id": "kato-kato-0338",
@@ -72539,12 +72539,12 @@
         "feeUnit": "person"
       },
       {
-        "divisionName": "마스터스부",
-        "gender": "무관",
-        "level": "마스터스",
-        "format": "복식",
+        "divisionName": "남자퓨처스부",
+        "gender": "미상",
+        "level": "미상",
+        "format": "미상",
         "playDate": "2027-01-30",
-        "startTime": "09:00",
+        "startTime": "13:00",
         "feeText": "개인복식 팀당 64,000원 [팀당 4천원 - 꿈나무육성기금]",
         "status": "미상",
         "registrationCountCurrent": null,
@@ -72571,10 +72571,10 @@
         "feeUnit": "person"
       },
       {
-        "divisionName": "남자퓨처스부",
-        "gender": "미상",
-        "level": "미상",
-        "format": "미상",
+        "divisionName": "마스터스부",
+        "gender": "무관",
+        "level": "마스터스",
+        "format": "복식",
         "playDate": "2027-01-31",
         "startTime": "09:00",
         "feeText": "개인복식 팀당 64,000원 [팀당 4천원 - 꿈나무육성기금]",
@@ -72593,8 +72593,8 @@
     "duplicateKey": "메이저스포츠산업배1차|2027-01-28||달빛공원송도모나크클럽서울대학교시흥캠퍼스스포츠파크",
     "confidenceScore": 100,
     "alternateSources": [],
-    "syncStatus": "new",
-    "firstSeenAt": "2027-01-01T01:57:28.451Z"
+    "firstSeenAt": "2027-01-01T01:57:28.451Z",
+    "syncStatus": "seen"
   },
   {
     "id": "local_assoc-dobong-86e945305d0d",
